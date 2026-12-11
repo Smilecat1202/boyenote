@@ -32,7 +32,7 @@
 
 ### 支持哪些平台？
 
-目前支持 Android（内测）与 macOS（内测），Windows 正在开发中，iOS、Linux 已规划。
+目前支持 Android、macOS、Windows（均在内测），iOS、Linux 已规划。
 
 ### 支持哪些同步方式？
 

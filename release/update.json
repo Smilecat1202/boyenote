@@ -1,29 +1,29 @@
 {
-  "version": "0.6.1",
-  "versionCode": 0,
-  "publishedAt": "2026-11-09T10:38:52.793Z",
-  "required": true,
-  "notes": "## 桌面端\n\n- 修复更新后云端模型报\"API Key 无效\"、网盘凭证失效：凭证主密钥在授权被拒绝时不再被错误重置，可在需要时重新授权后继续使用原有加密数据\n- 修复本地模型长对话偶发请求失败：本地上下文窗口由 4096 扩到 8192，与前端配置对齐\n- 修复云端模型因温度参数被拒导致的请求失败，命中后自动去掉该参数重试\n- 修复思考模型长时间推理被误判为超时断连：思考过程等任何有效输出都会重置计时，不再误报\n- 本地引擎中断时不再显示\"网络抖动\"，改为按实际来源提示\"本地模型响应超时\"",
+  "version": "0.7.6",
+  "versionCode": 1993,
+  "publishedAt": "2026-12-04T05:04:36.000Z",
+  "required": false,
+  "notes": "## 桌面端\n· 【审批中心】整体改版，信息分层更清楚，重任务自动转后台，已处理写明动作、误忽略可恢复，检查点可删可查，同名重复处理更合理，外链失效不再反复提醒\n· 【复盘与晨报】复盘分阶段后台执行，素材本地免费整理、确认后才调用 AI，支持自定义时间段；晨报可配置时间、自动汇总待办\n· 【编辑器】块手柄跟随光标、大纲左对齐，代码块聚焦不乱跳、复制不变源码，输入法上屏不撑高，表格单元格选中文字可快速排版或加双链\n· 【文件管理】支持 Shift 连选、一键全选和批量移动删除，多选不再出现原生蓝选\n· 【图片】粘贴截图自动按笔记名加时间命名，修复中文、空格路径和 Windows 花括号问题\n· 【PDF 与导出】长表格跨页自动重复表头、修复表格标题脱节，导出通知显示完整路径、点击可定位\n· 【AI 与录音】AI 入口统一、命令面板改菜单树，图标子菜单多处修复，整篇 AI 可插入、@ 可引用选区，录音待办自动带日期\n\n## 移动端\n· 【底部导航】升级为液态玻璃胶囊，按住放大、拖动被图标自然吸附，图标逐格变彩，边缘带折射光\n· 【我的与录音】新增触感反馈开关、可关闭震动，录音待办自动带日期\n· 【文档与界面】文档页顶部更紧凑、空文件夹显示路径，录音库和「我的」更清爽，过渡更顺滑\n· 【阅读器与系统】修复返回卡住、锁屏胶囊乱窜、录音面板卡住、待办误写等问题，转写失败按状态提示",
   "apk": {
-    "version": "0.6.0",
-    "versionCode": 1630,
+    "version": "0.7.6",
+    "versionCode": 1993,
     "arm64": {
-      "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.6.0/cloudnote-0.6.0-android-arm64.apk",
-      "sha256": "aa6f851a039ff956959669b0f5c85d5bf4fbf09b35129c641dc06bc3ce23b731"
+      "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.7.6/boyenote-0.7.6-android-arm64.apk",
+      "sha256": "001f06283b28c515faa79e23beddf833afece5b5cc6c9846e34bece42d80abda"
     }
   },
   "desktop": {
-    "version": "0.6.1",
+    "version": "0.7.6",
     "macos": {
       "aarch64": {
-        "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.6.1/cloudnote-0.6.1-mac-arm64.dmg",
-        "sha256": "3a8321420a356b20460df0eeb7f40de65fc4fa4b35dd8bf1b83b09cc63923531"
+        "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.7.6/boyenote-0.7.6-mac-arm64.dmg",
+        "sha256": "4970773b016d89acb9d0566797904ba8cdcb8b3cdddb926e47e7df1ea5915225"
       }
     },
     "windows": {
       "x64": {
-        "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.6.1/cloudnote-0.6.1-win-x64.exe",
-        "sha256": "f4edd576d1508f53a04b1946a67854677af2f943b0330ab116f1af995000e650"
+        "gitee": "https://gitee.com/guozhiyu/boyenote/releases/download/v0.7.6/boyenote-0.7.6-win-x64.exe",
+        "sha256": "65a2bf013ecac4cc9e6446871ee9750e682eb09335cc035b0255aa2bb4753b59"
       }
     }
   }
