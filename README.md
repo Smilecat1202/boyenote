@@ -31,7 +31,7 @@
 ---
 
 <p align="center">
-  <img src="assets/screenshots/desktop-inbox.jpg" alt="拨叶笔记桌面端速记与 AI 识别" width="920">
+  <img src="assets/screenshots/desktop-hero.png" alt="拨叶笔记桌面端速记主界面：文字与录音速记、文档树、AI 助手三栏布局" width="920">
 </p>
 
 纯 Markdown、本地优先，多网盘冗余同步、不丢东西；AI 助手「小叶」帮你整理标签、摘要与分类，但**所有改动都经你确认——它永远不替你乱动**。
@@ -42,14 +42,14 @@
 
 ### 01 · 好用的本地笔记
 - **所见即所得编辑器**：基于 CodeMirror，字节级保真，不擅自改动你的文字。
-- **多种视图组织知识**：文件夹、速记、标签、回顾、知识图谱随心切换。
+- **多种视图组织知识**：文件夹、速记、标签、日历、待办、知识图谱随心切换。
 - **关键词 + 语义混合检索**：毫秒级定位，本地向量补充召回，PDF 正文也搜得到。
 - **拍照取字 / 图片理解**：拍纸质文档、白板自动提取文字，还能就图片提问、让 AI 配文。
 - **录音转写**：离线语音模型按需下载，录音转文字后自动校正，中英文混读也能处理。
 - **离线可用**：本地运行，飞机上、断网时照样写。
 
 <p align="center">
-  <img src="assets/screenshots/desktop-dictate.jpg" alt="语音听写" width="780">
+  <img src="assets/screenshots/desktop-editor.png" alt="拨叶笔记编辑器：标题、列表、引用、代码块与右侧大纲，自动保存到本地" width="820">
 </p>
 
 ### 02 · 多网盘冗余
@@ -60,26 +60,26 @@
 - 同步走**你自己的网盘**，官方不经手、不中转，零订阅费。
 
 <p align="center">
-  <img src="assets/screenshots/graph-star.png" alt="知识图谱" width="640">
+  <img src="assets/screenshots/desktop-sync.png" alt="多网盘冗余同步：坚果云 WebDAV、阿里云 OSS、Git 三个目标的同步状态与同步活动" width="860">
 </p>
 
 ### 03 · AI 助手「小叶」
 - **智能标题、标签、摘要、分类**，划词即可处理，记录完自动归位。
 - **对话问答、就这篇 / 这张图提问**，回答可追溯，不做无凭无据的结论。
 - **所有改动都经你确认**：AI 提议、你审批，从不静默写库。
-- **云端 Key 或本地模型自由选**，内容不外传，费用你自己定。
+- **本地模型或云端 Key 自由选**，内容不外传，费用你自己定。
 - 拍照取字、录音转写后的**自动校正**，让记录更干净。
 
-## 🖼️ 界面一览
-
 <p align="center">
-  <img src="assets/screenshots/desktop-review.png" alt="桌面端回顾：往年今日与久违重逢" width="900">
-  <br><em>桌面端回顾：往年今日、久违重逢，洗一批旧笔记与过去重逢</em>
+  <img src="assets/screenshots/desktop-ai.png" alt="AI 助手小叶：本地模型运行状态、对话提取待办，可一键切换云端" width="860">
 </p>
 
+## 📱 全平台界面
+
+手机、平板与桌面数据互通，同一套内容在任何设备上都能接着看、接着写；移动端针对竖屏重新设计，晨报、语音速记、日历待办一屏掌握。
+
 <p align="center">
-  <img src="assets/screenshots/mobile-quick.jpg" alt="移动端速记" width="300">
-  <br><em>移动端速记：图文、语音随手捕捉，多端同步</em>
+  <img src="assets/screenshots/app-showcase.png" alt="拨叶笔记移动版：晨报、语音速记、日历待办三个手机界面，品牌渐变场景" width="920">
 </p>
 
 ## ⬇️ 下载
@@ -104,15 +104,7 @@
 
 ## 📮 反馈与社区
 
-遇到 Bug 或想提功能建议，欢迎进内测群反馈，也可以 [提交 Issue](https://github.com/Smilecat1202/boyenote/issues/new/choose)。
-
-<p align="center">
-  <img src="assets/wechat-group.png" width="240" alt="拨叶笔记内测群">
-  &nbsp;&nbsp;
-  <img src="assets/wechat-personal.png" width="240" alt="个人微信">
-</p>
-
-<p align="center">扫码加群；群码过期或满员，可加个人微信，备注「拨叶」拉你进群。</p>
+遇到 Bug 或想提功能建议，欢迎在 GitHub [提交 Issue](https://github.com/Smilecat1202/boyenote/issues/new/choose)，我们会逐条跟进。
 
 ## 📄 版权说明
 
