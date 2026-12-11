@@ -31,7 +31,7 @@
 ---
 
 <p align="center">
-  <img src="assets/screenshots/desktop-hero.png" alt="拨叶笔记桌面端速记主界面：文字与录音速记、文档树、AI 助手三栏布局" width="920">
+  <img src="assets/screenshots/hero.png" alt="拨叶笔记速记：语音与文字随手记录，真机界面" width="920">
 </p>
 
 纯 Markdown、本地优先，多网盘冗余同步、不丢东西；AI 助手「小叶」帮你整理标签、摘要与分类，但**所有改动都经你确认——它永远不替你乱动**。
@@ -49,7 +49,7 @@
 - **离线可用**：本地运行，飞机上、断网时照样写。
 
 <p align="center">
-  <img src="assets/screenshots/desktop-editor.png" alt="拨叶笔记编辑器：标题、列表、引用、代码块与右侧大纲，自动保存到本地" width="820">
+  <img src="assets/screenshots/editor.png" alt="拨叶笔记编辑器：所见即所得，自动保存到本地，真机界面" width="820">
 </p>
 
 ### 02 · 多网盘冗余
@@ -60,7 +60,7 @@
 - 同步走**你自己的网盘**，官方不经手、不中转，零订阅费。
 
 <p align="center">
-  <img src="assets/screenshots/desktop-sync.png" alt="多网盘冗余同步：坚果云 WebDAV、阿里云 OSS、Git 三个目标的同步状态与同步活动" width="860">
+  <img src="assets/screenshots/sync.png" alt="多网盘冗余同步：S3、WebDAV、Git 多个目标连接正常，真机界面" width="860">
 </p>
 
 ### 03 · AI 助手「小叶」
@@ -71,7 +71,7 @@
 - 拍照取字、录音转写后的**自动校正**，让记录更干净。
 
 <p align="center">
-  <img src="assets/screenshots/desktop-ai.png" alt="AI 助手小叶：本地模型运行状态、对话提取待办，可一键切换云端" width="860">
+  <img src="assets/screenshots/ai.png" alt="AI 助手小叶：本地模型离线运行，对话与笔记打通，真机界面" width="860">
 </p>
 
 ## 📱 全平台界面
@@ -79,7 +79,7 @@
 手机、平板与桌面数据互通，同一套内容在任何设备上都能接着看、接着写；移动端针对竖屏重新设计，晨报、语音速记、日历待办一屏掌握。
 
 <p align="center">
-  <img src="assets/screenshots/app-showcase.png" alt="拨叶笔记移动版：晨报、语音速记、日历待办三个手机界面，品牌渐变场景" width="920">
+  <img src="assets/screenshots/mobile.png" alt="拨叶笔记移动版：日历待办真机界面，与桌面端数据互通" width="920">
 </p>
 
 ## ⬇️ 下载
